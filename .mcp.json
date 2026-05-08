@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "dorm-db": {
+      "command": "python",
+      "args": ["mcp-server/dorm_db.py"]
+    },
+    "repair-ticket": {
+      "command": "python",
+      "args": ["mcp-server/repair_ticket.py"]
+    }
+  }
+}
